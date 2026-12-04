@@ -109,37 +109,6 @@ export const S04GoldenRules: React.FC<{ from: number; dur: number }> = ({ from, 
             سرمایه را به ۳ یا ۴ پله تقسیم کنید تا هیچ ریزشی شما را غافلگیر نکند!
           </Card>
 
-          {f >= bFollowCTA && (
-            <div
-              style={{
-                position: "absolute",
-                left: 515,
-                top: 685,
-                transform: `translate(-50%, -50%) scale(${ctaScale})`,
-                opacity: ctaOp,
-                background: COL.blue,
-                color: "#fff",
-                border: `4.5px solid ${COL.ink}`,
-                borderRadius: 44,
-                boxShadow: `6px 6px 0 ${COL.ink}`,
-                padding: "14px 34px",
-                fontFamily: FONT.title,
-                fontWeight: 900,
-                fontSize: 33,
-                direction: "rtl",
-                whiteSpace: "nowrap",
-                display: "flex",
-                alignItems: "center",
-                gap: 12,
-              }}
-            >
-              <span>این پست را ذخیره کنید و</span>
-              <bdi dir="ltr" style={{ fontFamily: "'Inter', sans-serif", fontWeight: 900, color: "#fff" }}>
-                @ghimatrooz
-              </bdi>
-              <span>را دنبال کنید</span>
-            </div>
-          )}
         </>
       }
     />

@@ -236,17 +236,6 @@ export const CoverReel1: React.FC = () => {
           بانک: آب شدن سرمایه!
         </div>
 
-        <div
-          style={{
-            fontFamily: "'Inter', sans-serif",
-            fontWeight: 700,
-            fontSize: 24,
-            color: COL.ink,
-            opacity: 0.35,
-          }}
-        >
-          @ghimatrooz
-        </div>
 
         <div
           style={{
@@ -395,17 +384,6 @@ export const CoverReel2: React.FC = () => {
           خرید هیجانی: ۲۰٪ ضرر!
         </div>
 
-        <div
-          style={{
-            fontFamily: "'Inter', sans-serif",
-            fontWeight: 700,
-            fontSize: 24,
-            color: COL.ink,
-            opacity: 0.35,
-          }}
-        >
-          @ghimatrooz
-        </div>
 
         <div
           style={{

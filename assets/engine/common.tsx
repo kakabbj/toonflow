@@ -369,33 +369,14 @@ export const StatBar: React.FC<{
   );
 };
 
-// Subtle, low-opacity page ID watermark in the safe zone (ONLY @ghimatrooz, no gold box, no "قیمت روز"!)
+// Watermark removed in this fork (was: @ghimatrooz page ID badge) — renders nothing.
+// The original drew a low-opacity handle at the bottom-left of every reel.
 export const ReelBadge: React.FC<{
   handle?: string;
   title?: string;
   accent?: string;
-}> = ({ handle = "@ghimatrooz" }) => {
-  return (
-    <div
-      style={{
-        position: "absolute",
-        left: 72,
-        top: 1236,
-        fontFamily: "'Inter', 'Vazirmatn', sans-serif",
-        fontWeight: 700,
-        fontSize: 24,
-        color: COL.ink,
-        opacity: 0.25,
-        letterSpacing: 0.6,
-        direction: "ltr",
-        userSelect: "none",
-        pointerEvents: "none",
-        zIndex: 20,
-      }}
-    >
-      {handle}
-    </div>
-  );
+}> = () => {
+  return null;
 };
 
 // Clean, minimalist burned-in subtitles positioned inside the Instagram Reels Safe Zone
